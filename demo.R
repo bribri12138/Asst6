@@ -1,0 +1,2 @@
+table(iris)
+summaruy(iris)
